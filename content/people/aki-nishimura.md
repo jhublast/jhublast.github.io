@@ -5,7 +5,7 @@ draft: false
 featured: true
 image: 'images/people/aki_nishimura.jpg'
 homepage: "https://aki-nishimura.github.io/"
-jobtitle: "Assistant Professor"
+jobtitle: "Associate Professor"
 department: "Department of Biostatistics"
 affiliation: 
 weight: 3
